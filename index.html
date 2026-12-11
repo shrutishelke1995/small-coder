@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Small Coders | Fun Coding Classes</title>
+  <meta name="description" content="Small Coders - Fun and creative coding classes for kids. Learn Scratch, HTML, CSS, JavaScript, games, animation and web page design.">
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Arial,Helvetica,sans-serif;color:#172033;background:#f8fbff;line-height:1.6}
+    .container{width:min(1100px,92%);margin:auto}
+    nav{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid #e8eef7}
+    .nav-inner{height:70px;display:flex;align-items:center;justify-content:space-between}
+    .logo{font-size:25px;font-weight:800;color:#5b4bdb;text-decoration:none}
+    .logo span{color:#ff8a3d}
+    nav a{margin-left:24px;text-decoration:none;color:#374151;font-weight:600}
+    .hero{padding:85px 0 75px;background:linear-gradient(135deg,#eef0ff,#fff5ed)}
+    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+    .badge{display:inline-block;background:#fff;border:1px solid #e2e5ff;color:#5b4bdb;padding:7px 14px;border-radius:30px;font-weight:700;margin-bottom:18px}
+    h1{font-size:clamp(42px,7vw,72px);line-height:1.05;margin-bottom:18px}
+    h1 span{color:#5b4bdb}
+    .hero p{font-size:19px;color:#596579;max-width:600px;margin-bottom:28px}
+    .btn{display:inline-block;padding:14px 23px;border-radius:12px;text-decoration:none;font-weight:800;margin-right:10px}
+    .primary{background:#5b4bdb;color:#fff;box-shadow:0 8px 20px #5b4bdb30}
+    .secondary{background:#fff;color:#374151;border:1px solid #dce3ee}
+    .code-card{background:#172033;color:#dbeafe;border-radius:22px;padding:25px;box-shadow:0 25px 50px #17203325}
+    .dots{display:flex;gap:7px;margin-bottom:20px}.dots i{width:10px;height:10px;border-radius:50%;background:#fff}
+    .code{font-family:Consolas,monospace;font-size:16px;line-height:2}
+    .purple{color:#c4b5fd}.orange{color:#fdba74}.green{color:#86efac}.blue{color:#93c5fd}
+    section{padding:75px 0}
+    .section-title{text-align:center;font-size:36px;margin-bottom:12px}
+    .section-sub{text-align:center;color:#667085;margin-bottom:40px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .card{background:#fff;padding:25px;border-radius:18px;border:1px solid #e9eef5;box-shadow:0 8px 25px #17203308}
+    .icon{font-size:32px;margin-bottom:10px}.card h3{margin-bottom:7px}.card p{color:#667085}
+    .course-list{display:grid;grid-template-columns:repeat(2,1fr);gap:15px;max-width:800px;margin:35px auto 0}
+    .course{background:#fff;border:1px solid #e6ebf2;padding:17px 20px;border-radius:13px;font-weight:700}
+    .course::before{content:"✓";color:#5b4bdb;margin-right:10px}
+    .cta{background:#5b4bdb;color:#fff;text-align:center;padding:65px 20px}
+    .cta h2{font-size:38px;margin-bottom:10px}.cta p{opacity:.9;margin-bottom:25px}
+    .cta .btn{background:#fff;color:#5b4bdb}
+    footer{padding:25px;text-align:center;background:#121827;color:#cbd5e1}
+    @media(max-width:760px){
+      .nav-links{display:none}.hero{padding:60px 0}.hero-grid{grid-template-columns:1fr}
+      .cards{grid-template-columns:1fr}.course-list{grid-template-columns:1fr}
+      section{padding:55px 0}.section-title{font-size:30px}
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="container nav-inner">
+      <a class="logo" href="#">Small <span>Coders</span></a>
+      <div class="nav-links">
+        <a href="#courses">Courses</a>
+        <a href="#why">Why Us</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge">💻 Fun Coding Classes for Kids</div>
+        <h1>Learn. Create. <span>Code!</span></h1>
+        <p>Welcome to <b>Small Coders</b> — a fun and friendly place where kids learn coding through games, creativity, animations and exciting projects.</p>
+        <a class="btn primary" href="https://wa.me/917021673224?text=Hi%20Small%20Coders%2C%20I%20am%20interested%20in%20your%20coding%20classes." target="_blank">Join Small Coders →</a>
+        <a class="btn secondary" href="#courses">Explore Courses</a>
+      </div>
+      <div class="code-card">
+        <div class="dots"><i></i><i></i><i></i></div>
+        <div class="code">
+          <span class="purple">fun</span> <span class="blue">createGame</span>() {<br>
+          &nbsp;&nbsp;<span class="orange">learn</span>(<span class="green">"Coding"</span>);<br>
+          &nbsp;&nbsp;<span class="orange">make</span>(<span class="green">"Games + Animation"</span>);<br>
+          &nbsp;&nbsp;<span class="orange">solve</span>(<span class="green">"Problems"</span>);<br>
+          &nbsp;&nbsp;<span class="purple">return</span> <span class="green">"Have Fun!"</span>;<br>
+          }
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="courses">
+    <div class="container">
+      <h2 class="section-title">What Kids Will Learn</h2>
+      <p class="section-sub">From first coding steps to building their own simple web pages.</p>
+      <div class="course-list">
+        <div class="course">Scratch</div>
+        <div class="course">Basic Logic</div>
+        <div class="course">Games</div>
+        <div class="course">Animation</div>
+        <div class="course">Simple Projects</div>
+        <div class="course">Problem Solving</div>
+        <div class="course">HTML</div>
+        <div class="course">CSS</div>
+        <div class="course">Basic JavaScript</div>
+        <div class="course">Web Page Design</div>
+        <div class="course">Simple Animations</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="container">
+      <h2 class="section-title">Why Small Coders?</h2>
+      <p class="section-sub">Coding should feel exciting, creative and easy to understand.</p>
+      <div class="cards">
+        <div class="card"><div class="icon">🎮</div><h3>Learn Through Fun</h3><p>Games and interactive activities make coding enjoyable.</p></div>
+        <div class="card"><div class="icon">🧠</div><h3>Build Logic</h3><p>Kids develop logical thinking and problem-solving skills.</p></div>
+        <div class="card"><div class="icon">🎨</div><h3>Create Projects</h3><p>Turn ideas into simple games, animations and web pages.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="contact">
+    <div class="container">
+      <h2>Ready to Start Coding? 🚀</h2>
+      <p>Give your child a fun first step into the world of coding.</p>
+      <a class="btn" href="https://wa.me/917021673224?text=Hi%20Small%20Coders%2C%20I%20would%20like%20to%20know%20more%20about%20the%20coding%20classes." target="_blank">💬 WhatsApp Us</a>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Small Coders · Fun Coding Classes
+  </footer>
+</body>
+</html>
